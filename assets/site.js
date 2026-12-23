@@ -1,5 +1,5 @@
 // Contact address
-var CONTACT_EMAIL = "";
+var CONTACT_EMAIL = "ramez2017live.fr@gmail.com";
 
 // Quiz questions and correct answer indexes
 var quizQuestions = [
