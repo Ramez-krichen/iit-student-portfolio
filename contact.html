@@ -12,7 +12,6 @@
       <div class="header-inner">
         <div class="header-title">
           <a class="site-name" href="index.html">Ramez Krichen</a>
-          <span class="site-description">Student portfolio</span>
           <button id="menu-button" class="menu-toggle" type="button" aria-expanded="false">Menu</button>
         </div>
         <nav id="nav" aria-label="Main navigation">
@@ -32,18 +31,20 @@
       </div>
     </header>
     <main id="content">
-      <div class="page-heading">
-        <h1>Contact</h1>
-        <p class="lead">Write to me using your email application.</p>
+      <div class="page-panel">
+        <div class="page-heading">
+          <h1>Contact</h1>
+          <p class="lead">Write to me using your email application.</p>
+        </div>
+        <form id="contact-form" class="card contact-form" action="mailto:ramez2017live.fr@gmail.com" method="post" enctype="text/plain">
+          <label>Your name<input type="text" name="name" required></label>
+          <label>Your email<input name="email" type="email" required></label>
+          <label>Subject<input type="text" name="subject" required></label>
+          <label>Message<textarea name="message" rows="6" required></textarea></label>
+          <button class="primary" type="submit">Open email app</button>
+          <p id="contact-status" role="status"></p>
+        </form>
       </div>
-      <form id="contact-form" class="card contact-form" action="mailto:ramez2017live.fr@gmail.com" method="post" enctype="text/plain">
-        <label>Your name<input type="text" name="name" required></label>
-        <label>Your email<input name="email" type="email" required></label>
-        <label>Subject<input type="text" name="subject" required></label>
-        <label>Message<textarea name="message" rows="6" required></textarea></label>
-        <button class="primary" type="submit">Open email app</button>
-        <p id="contact-status" role="status"></p>
-      </form>
     </main>
     <footer class="site-footer">
       <div>Ramez Krichen · <a href="contact.html">Contact</a></div>

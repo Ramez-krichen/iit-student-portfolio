@@ -12,7 +12,6 @@
       <div class="header-inner">
         <div class="header-title">
           <a class="site-name" href="index.html">Ramez Krichen</a>
-          <span class="site-description">Student portfolio</span>
           <button id="menu-button" class="menu-toggle" type="button" aria-expanded="false">Menu</button>
         </div>
         <nav id="nav" aria-label="Main navigation">
@@ -32,28 +31,28 @@
       </div>
     </header>
     <main id="content">
-      <section class="intro">
-        <div class="intro-copy">
-          <h1>Hi, I'm Ramez.</h1>
-          <p>I'm a first-year Computer Engineering student at IIT. I studied Software Engineering at ESPIN from 2024 to 2026.</p>
-          <p>I've worked on an online shop, an office supplies app and an automated web scraping project during my internships.</p>
-          <p><a href="education.html">My education</a> &nbsp;·&nbsp; <a href="contact.html">Get in touch</a></p>
-        </div>
-        <figure class="home-school">
+      <section class="panel profile-panel" aria-labelledby="profile-title">
+        <figure class="profile-mark">
           <img src="assets/iit-logo.png" alt="IIT logo">
-          <figcaption>Computer Engineering at IIT</figcaption>
+          <figcaption>Currently at IIT</figcaption>
         </figure>
+        <div class="profile-copy">
+          <h1 id="profile-title">Computer Engineering Student</h1>
+          <p>I'm Ramez Krichen, a first-year Computer Engineering student at IIT. I studied Software Engineering at ESPIN from 2024 to 2026.</p>
+          <p>During my internships, I worked on a WooCommerce shop, an office supplies app and an automated web scraping project.</p>
+          <p><a href="education.html">My education</a> · <a href="experience.html">My internship experience</a></p>
+        </div>
       </section>
-      <section>
+      <section class="panel">
         <h2>My internships</h2>
-        <ul class="home-list">
+        <ul>
           <li><strong>ID Software Solution</strong> — WooCommerce, 1 month</li>
           <li><strong>Comptoir Hammami</strong> — Office supplies management app, 1 month</li>
           <li><strong>Final-year project</strong> — Automated web scraping, 3 months</li>
         </ul>
         <p><a href="experience.html">Read about my experience</a></p>
       </section>
-      <section>
+      <section class="panel">
         <h2>Football</h2>
         <p>I enjoy playing football and watching matches. I also made a short football quiz for this site.</p>
         <p><a href="quiz.html">Try the quiz</a></p>

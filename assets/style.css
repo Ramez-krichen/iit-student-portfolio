@@ -2,23 +2,23 @@
 
 body {
   margin: 0;
-  background: #ffffff;
-  color: #233348;
+  background: #e9edf1;
+  color: #172741;
   font-family: Arial, sans-serif;
-  font-size: 16px;
+  font-size: 18px;
   line-height: 1.6;
 }
 
 a {
-  color: #235b9e;
+  color: #08756f;
 }
 
 a:hover {
-  color: #173e70;
+  color: #07534f;
 }
 
 a:focus, button:focus, input:focus, textarea:focus {
-  outline: 2px solid #235b9e;
+  outline: 2px solid #08756f;
   outline-offset: 3px;
 }
 
@@ -36,95 +36,102 @@ a:focus, button:focus, input:focus, textarea:focus {
 
 /* Header and navigation */
 .site-header {
-  background: #f4f6f8;
-  border-bottom: 1px solid #d9e0e7;
-}
-
-.header-inner, main, .site-footer div {
-  max-width: 1000px;
-  margin: 0 auto;
+  background: #14233c;
+  border-bottom: 5px solid #efbb16;
 }
 
 .header-inner {
-  padding: 18px 24px 0;
+  max-width: 1450px;
+  margin: 0 auto;
+  padding: 16px 3% 0;
 }
 
 .header-title {
   display: flex;
   align-items: center;
-  gap: 14px;
+  justify-content: space-between;
 }
 
 .site-name {
-  color: #203750;
+  color: white;
   font-family: Georgia, serif;
-  font-size: 24px;
+  font-size: 34px;
   font-weight: bold;
   text-decoration: none;
 }
 
+.site-name:hover {
+  color: white;
+}
+
 .site-description {
-  color: #526273;
-  font-size: 14px;
+  display: none;
 }
 
 nav ul {
   display: flex;
   flex-wrap: wrap;
-  gap: 0 18px;
-  margin: 10px 0 0;
+  gap: 0 20px;
+  margin: 8px 0 0;
   padding: 0;
   list-style: none;
 }
 
 nav a {
   display: block;
-  padding: 8px 0 10px;
+  padding: 6px 0 10px;
   border-bottom: 2px solid transparent;
-  color: #394b60;
-  font-size: 15px;
+  color: #f2f5fa;
   text-decoration: none;
 }
 
 nav a:hover, nav a.active {
-  border-bottom-color: #235b9e;
-  color: #235b9e;
-}
-
-nav a.active {
-  font-weight: bold;
+  border-bottom-color: #efbb16;
+  color: white;
 }
 
 .menu-toggle {
   display: none;
 }
 
-/* Page content */
+/* Page panels */
 main {
-  padding: 36px 24px 48px;
+  max-width: 1450px;
+  margin: 0 auto;
+  padding: 32px 3% 44px;
+}
+
+.panel, .page-panel {
+  margin-bottom: 24px;
+  padding: 26px 30px;
+  border-left: 6px solid #08756f;
+  border-radius: 12px;
+  background: #fbfbfc;
+  box-shadow: 0 3px 12px rgba(20, 35, 60, 0.07);
 }
 
 h1, h2, h3 {
-  color: #203750;
-  line-height: 1.2;
+  color: #14233c;
+  font-family: Georgia, serif;
+  line-height: 1.25;
 }
 
 h1, h2 {
-  font-family: Georgia, serif;
+  margin: 0 0 14px;
+  font-size: 30px;
 }
 
-h1 {
-  margin: 0 0 12px;
-  font-size: 40px;
-}
-
-h2 {
+h3 {
   margin: 0 0 8px;
-  font-size: 25px;
+  font-size: 23px;
 }
 
 p {
-  margin: 0 0 12px;
+  margin: 0 0 14px;
+}
+
+p:last-child {
+  margin-bottom: 0;
 }
 
 .page-heading {
@@ -132,80 +139,82 @@ p {
 }
 
 .lead, .meta {
-  color: #526273;
+  color: #45566b;
 }
 
-.intro {
+/* Home page */
+.profile-panel {
   display: flex;
-  justify-content: space-between;
   align-items: center;
-  gap: 24px;
-  padding: 8px 0 24px;
-  border-bottom: 1px solid #d9e0e7;
+  gap: 28px;
 }
 
-.intro h1 {
-  font-size: 52px;
-}
-
-.intro-copy {
-  max-width: 680px;
-}
-
-.home-school {
+.profile-mark {
+  width: 195px;
   margin: 0;
   text-align: center;
-  color: #526273;
-  font-size: 14px;
+  color: #45566b;
+  font-size: 15px;
 }
 
-.home-school img {
-  width: 150px;
-  height: auto;
+.profile-mark img {
+  display: block;
+  width: 190px;
+  height: 190px;
+  border: 1px solid #d4dce6;
+  border-radius: 50%;
+  background: white;
+  object-fit: contain;
 }
 
-main > section:not(.intro) {
-  margin-top: 24px;
+.profile-copy {
+  flex: 1;
 }
 
-.home-list {
-  padding-left: 22px;
+.panel ul {
+  padding-left: 24px;
 }
 
-.home-list li {
-  margin-bottom: 6px;
+.panel li {
+  margin: 5px 0;
 }
 
-/* Education, experience and other entries */
+/* Education and other entries */
 .card-list .card {
-  padding: 16px 0;
-  border-bottom: 1px solid #d9e0e7;
+  padding: 18px 0;
+  border-bottom: 1px solid #d1dae5;
 }
 
 .card-list .card:first-child {
   padding-top: 0;
 }
 
-.card h2 {
-  font-size: 23px;
+.card-list .card:last-child {
+  padding-bottom: 0;
+  border-bottom: 0;
 }
 
-.card p:last-child {
-  margin-bottom: 0;
+.card h2 {
+  margin-bottom: 6px;
+  font-size: 24px;
+}
+
+.card p {
+  margin-bottom: 6px;
 }
 
 .meta {
-  font-size: 14px;
+  font-size: 16px;
 }
 
 .education-card {
   display: flex;
   align-items: center;
-  gap: 20px;
+  gap: 22px;
 }
 
 .education-logo {
-  width: 110px;
+  width: 125px;
   height: auto;
 }
 
@@ -216,23 +225,27 @@ table {
 }
 
 caption {
-  padding: 6px 0;
-  color: #526273;
+  padding: 8px 0;
   text-align: left;
 }
 
 th, td {
-  padding: 10px 12px;
-  border-bottom: 1px solid #d9e0e7;
+  padding: 12px 14px;
+  border: 1px solid #d1dae5;
   text-align: left;
 }
 
-th {
-  background: #f4f6f8;
+thead th {
+  background: #14233c;
+  color: white;
+}
+
+tbody tr:nth-child(even) {
+  background: #edf1f5;
 }
 
 .contact-form {
-  max-width: 620px;
+  max-width: 700px;
 }
 
 .contact-form label {
@@ -246,29 +259,27 @@ input[type="text"], input[type="email"], textarea {
   width: 100%;
   box-sizing: border-box;
   margin-top: 5px;
-  padding: 9px;
+  padding: 10px;
   border: 1px solid #aebbc8;
-  border-radius: 4px;
+  border-radius: 5px;
   background: white;
-  color: #233348;
+  color: #172741;
   font: inherit;
 }
 
 button, .primary {
   padding: 9px 15px;
-  border: 1px solid #235b9e;
-  border-radius: 4px;
-  background: #235b9e;
+  border: 1px solid #08756f;
+  border-radius: 5px;
+  background: #08756f;
   color: white;
   font: inherit;
   cursor: pointer;
 }
 
-/* The quiz uses one box for all questions */
+/* Quiz */
 .quiz-box {
-  padding: 20px;
-  border: 1px solid #d9e0e7;
-  border-radius: 6px;
+  padding: 0;
 }
 
 .quiz-box fieldset {
@@ -276,7 +287,7 @@ button, .primary {
   margin: 0 0 18px;
   padding: 0 0 14px;
   border: 0;
-  border-bottom: 1px solid #d9e0e7;
+  border-bottom: 1px solid #d1dae5;
 }
 
 legend {
@@ -292,14 +303,7 @@ fieldset label {
 
 .result {
   display: none;
-  margin-top: 20px;
-  padding: 18px;
-  border: 1px solid #d9e0e7;
-  border-radius: 6px;
-}
-
-#score-detail {
-  color: #526273;
+  margin-top: 22px;
 }
 
 #score-status {
@@ -318,29 +322,36 @@ fieldset label {
 }
 
 .site-footer {
-  border-top: 1px solid #d9e0e7;
-  background: #f4f6f8;
-  color: #526273;
-  font-size: 14px;
+  padding: 16px 3%;
+  border-top: 1px solid #d1dae5;
+  background: #14233c;
+  color: white;
+  text-align: center;
+  font-size: 15px;
 }
 
-.site-footer div {
-  padding: 14px 24px;
+.site-footer a {
+  color: #ffe08a;
+}
+
+.menu-toggle {
+  display: none;
 }
 
 @media (max-width: 720px) {
   .header-inner {
-    padding: 14px 16px;
+    padding: 12px 16px;
   }
 
-  .header-title {
-    flex-wrap: wrap;
-    gap: 8px;
+  .site-name {
+    font-size: 26px;
   }
 
   .menu-toggle {
     display: block;
-    margin-left: auto;
+    border-color: #efbb16;
+    background: transparent;
+    color: white;
   }
 
   nav {
@@ -356,37 +367,35 @@ fieldset label {
   }
 
   nav a {
-    padding: 7px 0;
+    padding: 6px 0;
   }
 
   main {
-    padding: 24px 16px 36px;
+    padding: 20px 14px 30px;
   }
 
-  .intro h1 {
-    font-size: 38px;
+  .panel, .page-panel {
+    padding: 18px;
   }
 
-  .intro {
+  .profile-panel, .education-card {
     align-items: flex-start;
     flex-direction: column;
+    gap: 12px;
   }
 
-  .home-school img {
-    width: 110px;
+  .profile-mark img {
+    width: 125px;
+    height: 125px;
   }
 
-  h1 {
-    font-size: 32px;
+  h1, h2 {
+    font-size: 25px;
   }
+}
 
-  .education-card {
-    align-items: flex-start;
-    flex-direction: column;
-    gap: 8px;
-  }
-
-  .quiz-box {
-    padding: 14px;
-  }
+/* Keep the complete school logo visible inside the profile circle. */
+.profile-mark img {
+  box-sizing: border-box;
+  padding: 15px;
 }
