@@ -2,6 +2,9 @@
 
 body {
   margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
   background: #e9edf1;
   color: #172741;
   font-family: Arial, sans-serif;
@@ -96,6 +99,9 @@ nav a:hover, nav a.active {
 
 /* Page panels */
 main {
+  box-sizing: border-box;
+  width: 100%;
+  flex: 1;
   max-width: 1450px;
   margin: 0 auto;
   padding: 32px 3% 44px;
@@ -322,11 +328,10 @@ fieldset label {
 }
 
 .site-footer {
-  padding: 16px 3%;
-  border-top: 1px solid #d1dae5;
+  padding: 18px 3%;
+  border-top: 4px solid #efbb16;
   background: #14233c;
   color: white;
-  text-align: center;
   font-size: 15px;
 }
 
@@ -394,8 +399,66 @@ fieldset label {
   }
 }
 
-/* Keep the complete school logo visible inside the profile circle. */
+/* Profile photo and internship logos */
 .profile-mark img {
   box-sizing: border-box;
-  padding: 15px;
+  width: 170px;
+  height: 205px;
+  padding: 0;
+  border-radius: 10px;
+  object-fit: cover;
+  object-position: center;
+  margin: 0 auto 5px;
+}
+
+.experience-card {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+}
+
+.company-logo {
+  width: 125px;
+  height: 95px;
+  object-fit: contain;
+  background: white;
+  border: 1px solid #d1dae5;
+  border-radius: 8px;
+}
+
+.qualification-mark {
+  width: 125px;
+  flex-shrink: 0;
+  color: #08756f;
+  font-family: Georgia, serif;
+  font-weight: bold;
+  text-align: center;
+}
+
+.contact-email {
+  margin-top: 20px;
+  overflow-wrap: anywhere;
+}
+
+.footer-inner {
+  max-width: 1450px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 8px 20px;
+}
+
+@media (max-width: 720px) {
+  .experience-card {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .profile-mark img {
+    width: 125px;
+    height: 150px;
+    margin-left: 0;
+  }
 }
