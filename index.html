@@ -8,86 +8,60 @@
   </head>
   <body>
     <a class="skip" href="#content">Skip to content</a>
-    <aside class="sidebar">
-      <a class="brand" href="index.html"><span class="mark">&lt;/&gt;</span><span>Portfolio<small>Student journal</small></span></a>
-      <button id="menu-button" class="menu-toggle" type="button">Menu</button>
-      <nav id="nav">
-        <p class="nav-label">EXPLORE</p>
-        <ul>
-          <li>
-            <a href="index.html" class="active"><span>Home</span></a>
-          </li>
-          <li>
-            <a href="education.html"><span>Education</span></a>
-          </li>
-          <li>
-            <a href="skills.html"><span>Skills</span></a>
-          </li>
-          <li>
-            <a href="experience.html"><span>Experience</span></a>
-          </li>
-          <li>
-            <a href="events.html"><span>Events</span></a>
-          </li>
-          <li>
-            <a href="courses.html"><span>Courses &amp; projects</span></a>
-          </li>
-          <li>
-            <a href="interests.html"><span>Interests</span></a>
-          </li>
-          <li>
-            <a href="quiz.html"><span>Quiz</span></a>
-          </li>
-          <li>
-            <a href="contact.html"><span>Contact</span></a>
-          </li>
-          <li>
-            <a href="iit.html"><span>IIT testimonial</span></a>
-          </li>
+    <header class="site-header">
+      <div class="header-inner">
+        <div class="header-title">
+          <a class="site-name" href="index.html">Ramez Krichen</a>
+          <span class="site-description">Student portfolio</span>
+          <button id="menu-button" class="menu-toggle" type="button" aria-expanded="false">Menu</button>
+        </div>
+        <nav id="nav" aria-label="Main navigation">
+          <ul>
+            <li><a href="index.html" class="active" aria-current="page">Home</a></li>
+            <li><a href="education.html">Education</a></li>
+            <li><a href="skills.html">Skills</a></li>
+            <li><a href="experience.html">Experience</a></li>
+            <li><a href="events.html">Events</a></li>
+            <li><a href="courses.html">Courses &amp; projects</a></li>
+            <li><a href="interests.html">Interests</a></li>
+            <li><a href="quiz.html">Quiz</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="iit.html">IIT testimonial</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <main id="content">
+      <section class="intro">
+        <div class="intro-copy">
+          <h1>Hi, I'm Ramez.</h1>
+          <p>I'm a first-year Computer Engineering student at IIT. I studied Software Engineering at ESPIN from 2024 to 2026.</p>
+          <p>I've worked on an online shop, an office supplies app and an automated web scraping project during my internships.</p>
+          <p><a href="education.html">My education</a> &nbsp;·&nbsp; <a href="contact.html">Get in touch</a></p>
+        </div>
+        <figure class="home-school">
+          <img src="assets/iit-logo.png" alt="IIT logo">
+          <figcaption>Computer Engineering at IIT</figcaption>
+        </figure>
+      </section>
+      <section>
+        <h2>My internships</h2>
+        <ul class="home-list">
+          <li><strong>ID Software Solution</strong> — WooCommerce, 1 month</li>
+          <li><strong>Comptoir Hammami</strong> — Office supplies management app, 1 month</li>
+          <li><strong>Final-year project</strong> — Automated web scraping, 3 months</li>
         </ul>
-      </nav>
-      <div class="side-foot">IIT <span>·</span> Personal portfolio</div>
-    </aside>
-    <div class="workspace">
-      <header class="top"><span>Student portfolio</span><span class="crumb"> / </span><strong>Home</strong></header>
-      <main id="content">
-        <section class="hero">
-          <div class="hero-copy">
-            <p class="eyebrow"><span class="dot"></span> PERSONAL PORTFOLIO</p>
-            <h1>Hello, I am<br><em>Ramez Krichen</em></h1>
-            <p class="lead">I am a first-year computer engineering student at IIT. My experience includes web applications, e-commerce and automated web scraping. Explore my portfolio to learn more.</p>
-            <div class="actions">
-              <a class="primary" href="education.html">Explore my education <span>↗</span></a>
-              <a class="secondary" href="contact.html">Contact me</a>
-            </div>
-          </div>
-          <div class="hero-art"><img src="assets/structure.png" alt="Geometric illustration of stacked blocks on a digital grid"><span class="art-caption">FIG. 01 <b>·</b> DIGITAL STRUCTURE</span></div>
-        </section>
-        <section class="overview">
-          <div class="section-heading">
-            <div>
-              <p class="eyebrow">AT A GLANCE</p>
-              <h2>My profile at a glance</h2>
-            </div>
-          </div>
-          <div class="facts">
-            <div><small>FIELD OF STUDY</small><strong>Computer engineering</strong></div>
-            <div><small>YEAR</small><strong>First year</strong></div>
-            <div><small>INSTITUTION</small><strong>IIT</strong></div>
-          </div>
-        </section>
-        <section class="overview">
-          <p class="eyebrow">EXPLORE MORE</p>
-          <h2>Explore the portfolio</h2>
-          <div class="quick">
-            <a href="education.html"><strong>Education</strong><span>↗</span></a>
-            <a href="skills.html"><strong>Skills</strong><span>↗</span></a>
-            <a href="experience.html"><strong>Experience</strong><span>↗</span></a>
-          </div>
-        </section>
-      </main>
-      <footer>Student portfolio <span>·</span> Ramez Krichen</footer>
-    </div>
+        <p><a href="experience.html">Read about my experience</a></p>
+      </section>
+      <section>
+        <h2>Football</h2>
+        <p>I enjoy playing football and watching matches. I also made a short football quiz for this site.</p>
+        <p><a href="quiz.html">Try the quiz</a></p>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div>Ramez Krichen · <a href="contact.html">Contact</a></div>
+    </footer>
     <script src="assets/site.js"></script>
   </body>
 </html>

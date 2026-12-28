@@ -8,87 +8,68 @@
   </head>
   <body>
     <a class="skip" href="#content">Skip to content</a>
-    <aside class="sidebar">
-      <a class="brand" href="index.html"><span class="mark">&lt;/&gt;</span><span>Portfolio<small>Student journal</small></span></a>
-      <button id="menu-button" class="menu-toggle" type="button">Menu</button>
-      <nav id="nav">
-        <p class="nav-label">EXPLORE</p>
-        <ul>
-          <li>
-            <a href="index.html"><span>Home</span></a>
-          </li>
-          <li>
-            <a href="education.html"><span>Education</span></a>
-          </li>
-          <li>
-            <a href="skills.html" class="active"><span>Skills</span></a>
-          </li>
-          <li>
-            <a href="experience.html"><span>Experience</span></a>
-          </li>
-          <li>
-            <a href="events.html"><span>Events</span></a>
-          </li>
-          <li>
-            <a href="courses.html"><span>Courses &amp; projects</span></a>
-          </li>
-          <li>
-            <a href="interests.html"><span>Interests</span></a>
-          </li>
-          <li>
-            <a href="quiz.html"><span>Quiz</span></a>
-          </li>
-          <li>
-            <a href="contact.html"><span>Contact</span></a>
-          </li>
-          <li>
-            <a href="iit.html"><span>IIT testimonial</span></a>
-          </li>
-        </ul>
-      </nav>
-      <div class="side-foot">IIT <span>·</span> Personal portfolio</div>
-    </aside>
-    <div class="workspace">
-      <header class="top"><span>Student portfolio</span><span class="crumb"> / </span><strong>Skills</strong></header>
-      <main id="content">
-        <div class="page-heading">
-          <p class="eyebrow"><span class="dot"></span> PERSONAL PORTFOLIO</p>
-          <h1>Skills</h1>
-          <p class="lead">The tools and methods I know.</p>
+    <header class="site-header">
+      <div class="header-inner">
+        <div class="header-title">
+          <a class="site-name" href="index.html">Ramez Krichen</a>
+          <span class="site-description">Student portfolio</span>
+          <button id="menu-button" class="menu-toggle" type="button" aria-expanded="false">Menu</button>
         </div>
-        <section class="card-list">
-          <article class="card">
-            <div>
-              <h2>Web development</h2>
-              <p class="meta">Web applications</p>
-              <p>Experience building a web application for office supplies management.</p>
-            </div>
-          </article>
-          <article class="card">
-            <div>
-              <h2>E-commerce</h2>
-              <p class="meta">WooCommerce</p>
-              <p>Worked with WooCommerce during my internship at ID Software Solution.</p>
-            </div>
-          </article>
-          <article class="card">
-            <div>
-              <h2>Web scraping</h2>
-              <p class="meta">Automation</p>
-              <p>Worked on an automated intelligent scraping system for my final-year project.</p>
-            </div>
-          </article>
-          <article class="card">
-            <div>
-              <h2>HTML, CSS and JavaScript</h2>
-              <p class="meta">Portfolio development</p>
-              <p>Used HTML for page structure, CSS for styling and JavaScript for the interactive quiz.</p>
-            </div>
-          </article>
-        </section>
-      </main>
-      <footer>Student portfolio <span>·</span> Ramez Krichen</footer>
-    </div>
+        <nav id="nav" aria-label="Main navigation">
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="education.html">Education</a></li>
+            <li><a href="skills.html" class="active" aria-current="page">Skills</a></li>
+            <li><a href="experience.html">Experience</a></li>
+            <li><a href="events.html">Events</a></li>
+            <li><a href="courses.html">Courses &amp; projects</a></li>
+            <li><a href="interests.html">Interests</a></li>
+            <li><a href="quiz.html">Quiz</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="iit.html">IIT testimonial</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <main id="content">
+      <div class="page-heading">
+        <h1>Skills</h1>
+        <p class="lead">Some of the tools I've used in my projects.</p>
+      </div>
+      <section class="card-list">
+        <article class="card">
+          <div>
+            <h2>Web development</h2>
+            <p class="meta">Web applications</p>
+            <p>I worked on an office supplies management app at Comptoir Hammami.</p>
+          </div>
+        </article>
+        <article class="card">
+          <div>
+            <h2>E-commerce</h2>
+            <p class="meta">WooCommerce</p>
+            <p>I used WooCommerce on an e-commerce project at ID Software Solution.</p>
+          </div>
+        </article>
+        <article class="card">
+          <div>
+            <h2>Web scraping</h2>
+            <p class="meta">Automation</p>
+            <p>My final-year project involved building an automated web scraping system.</p>
+          </div>
+        </article>
+        <article class="card">
+          <div>
+            <h2>HTML, CSS and JavaScript</h2>
+            <p class="meta">Portfolio development</p>
+            <p>I used these three tools to build this website and its football quiz.</p>
+          </div>
+        </article>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div>Ramez Krichen · <a href="contact.html">Contact</a></div>
+    </footer>
     <script src="assets/site.js"></script>
   </body>
 </html>

@@ -113,15 +113,17 @@ var quizQuestions = [
   ]
 ];
 
-/* Menu mobile */
+/* Mobile menu */
 var menuButton = document.getElementById("menu-button");
 var navigation = document.getElementById("nav");
 if (menuButton) {
   menuButton.addEventListener("click", function () {
     if (navigation.className == "open") {
       navigation.className = "";
+      menuButton.setAttribute("aria-expanded", "false");
     } else {
       navigation.className = "open";
+      menuButton.setAttribute("aria-expanded", "true");
     }
   });
 }
