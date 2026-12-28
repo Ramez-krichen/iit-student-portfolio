@@ -128,3 +128,30 @@ footer { border-top: 1px solid #dce3ee; margin-top: 20px; padding: 14px 30px; co
   .facts, .quick, .actions { flex-direction: column; }
   .contact-form { width: auto; }
 }
+
+/* One box for all quiz questions */
+.quiz-box {
+  background-color: white;
+  border: 1px solid #dce3ee;
+  border-radius: 12px;
+  padding: 20px;
+}
+.quiz-box fieldset {
+  min-width: 0;
+  border: 0;
+  border-bottom: 1px solid #dce3ee;
+  border-radius: 0;
+  padding: 0 0 14px;
+  margin: 0 0 18px;
+}
+.quiz-box legend { padding: 0; margin-bottom: 8px; }
+#score-status {
+  padding: 8px 12px;
+  border-radius: 6px;
+  font-weight: bold;
+}
+#score-status.passed { background-color: #e2f4e7; color: #185b32; }
+#score-status.failed { background-color: #fce8e6; color: #84231d; }
+@media (max-width: 700px) {
+  .quiz-box { padding: 14px; }
+}

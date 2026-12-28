@@ -151,7 +151,15 @@ if (quizForm) {
     var percentage = Math.round(score * 100 / total);
     document.getElementById("score").textContent = "Your score: " + score + " / " + total + " points";
     document.getElementById("score-detail").textContent =
-      "Correct: " + score + " | Incorrect: " + incorrect + " | Accuracy: " + percentage + "%";
+      "Correct: " + score + " | Incorrect: " + incorrect + " | Success rate: " + percentage + "%";
+    var status = document.getElementById("score-status");
+    if (score * 100 >= total * 80) {
+      status.textContent = "Passed! You reached the 80% pass mark.";
+      status.className = "passed";
+    } else {
+      status.textContent = "Not passed. The pass mark is 80%.";
+      status.className = "failed";
+    }
     document.getElementById("result").style.display = "block";
     return false;
   };
