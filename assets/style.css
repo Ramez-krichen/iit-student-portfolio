@@ -99,6 +99,8 @@ fieldset { margin: 0 0 14px; }
 legend { font-weight: bold; font-size: 17px; }
 fieldset label { display: block; padding: 5px; }
 .result { display: none; margin-top: 15px; }
+.result h2 { color: #315cce; }
+#score-detail { font-weight: bold; margin-bottom: 12px; }
 table { border-collapse: collapse; width: 100%; background-color: white; }
 caption { text-align: left; color: #52627a; padding: 8px 0; }
 th, td { text-align: left; padding: 10px; border: 1px solid #dce3ee; }

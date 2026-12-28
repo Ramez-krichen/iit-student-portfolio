@@ -146,7 +146,12 @@ if (quizForm) {
         return false;
       }
     }
-    document.getElementById("score").textContent = "Your score: " + score + " / " + quizQuestions.length;
+    var total = quizQuestions.length;
+    var incorrect = total - score;
+    var percentage = Math.round(score * 100 / total);
+    document.getElementById("score").textContent = "Your score: " + score + " / " + total + " points";
+    document.getElementById("score-detail").textContent =
+      "Correct: " + score + " | Incorrect: " + incorrect + " | Accuracy: " + percentage + "%";
     document.getElementById("result").style.display = "block";
     return false;
   };
